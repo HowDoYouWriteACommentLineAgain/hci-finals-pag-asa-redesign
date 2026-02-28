@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGASA Rework | Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="logo-section">
+                <img src="./imgs/logo2.png" width="40px" alt="DOST-PAGASA" class="logo">
+                <h2>PAG-ASA</h2>
+            </div>
+            <div class="navigation">
+                <a href="#" class="active">HOME</a>
+                <a href="#">FORECAST</a>
+                <a href="#">BULLETIN</a>
+                <a href="#">ADVISORY</a>
+                <a href="#">ASTRONOMY</a>
+            </div>
+        </header>
+
+        <main class="content">
+            <section class="hero-banner">
+                <div class="location-header">
+                    <h1>Luneta, Metro Manila</h1>
+                    <button class="btn-location">Set Location ▾</button>
+                </div>
+                
+                <div class="weather-summary">
+                    <h2>OCCASIONAL RAINS (AMBON MINSAN-MINSAN)</h2>
+                    <p>HIGH: 31°C | LOW: 31°C</p>
+                    <p class="date">SAT, FEB 14</p>
+                </div>
+
+                <div class="alert-box flood">
+                    ADVISORY: GENERAL FLOOD WARNING IS IN EFFECT
+                </div>
+                <div class="alert-box cyclone">
+                    Bulletin: No Active Tropical Cyclone within the Philippine Area of Responsibility
+                </div>
+            </section>
+
+            <section class="forecast-chart">
+                <h3>FORECAST for Luneta, Metro Manila</h3>
+                <div id="chart-container">
+                    <p class="source-text">Source: PAGASA WRF Model | As of: Feb 14, 2026</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
